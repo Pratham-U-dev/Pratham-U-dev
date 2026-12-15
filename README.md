@@ -1,48 +1,38 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Pratham%20U&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20%7C%20ML%20%7C%20Full-Stack%20%7C%20Automation&descAlignY=55&descSize=18" width="100%"/>
+<div align="center">
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=6AD3F7&center=true&vCenter=true&width=600&lines=Final-year+AI+%26+ML+Student+%F0%9F%A7%A0;Full-Stack+Developer+%7C+Rapid+Prototyper;Building+software+that+solves+real+problems;OCR+%7C+Automation+%7C+Vehicle+Telemetry+%7C+Cloud" alt="Typing SVG" />
-  </a>
-</p>
+<img src="./assets/hero.svg" alt="Pratham U — AI & ML Engineer focused on LLMs, RAG and AI Agents" width="100%"/>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/pratham-u-4723a32b9/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:pratham.u05@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://prathamu.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Pratham-U-dev&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS" />
-</p>
+<br/>
 
----
+<a href="https://www.linkedin.com/in/pratham-u-4723a32b9/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:pratham.u05@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://prathamu.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=Pratham-U-dev&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS" />
 
-## 🧑‍💻 About Me
+</div>
 
-```yaml
-name: Pratham U
-location: Mangaluru, Karnataka, India
-education: B.E. in AI & ML — St. Joseph Engineering College (Final Year)
+<br/>
 
-focus:
-  - End-to-end product development (idea → deployment)
-  - OCR & Document Intelligence
-  - LLMs, Workflow Automation, Cloud Platforms
-  - DSA, Java & System Design (currently sharpening)
+<img src="./assets/terminal.svg" alt="Terminal: whoami, focus, stack" width="100%"/>
 
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-currently_exploring:
-  - Vehicle telemetry & ML-based anomaly detection
-  - n8n & UiPath automation workflows
-```
+## 🎯 Current Focus
 
----
+<img src="./assets/focus.svg" alt="Current focus: LLMs, RAG, AI Agents" width="100%"/>
 
-## 🛠️ Tech Stack
+<br/>
+
+> I like owning a project end to end, from idea and backend to deployment and UX.
+> Right now I'm going deep on **LLM applications**: retrieval, grounding, and agents that can actually use tools.
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 **Languages**
 
@@ -70,28 +60,16 @@ currently_exploring:
   <img src="https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white" />
 </p>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 📊 GitHub Stats
 
-<p align="center">
-  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Pratham-U-dev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=false&hide_border=true&bg_color=0D1117&title_color=6AD3F7&icon_color=6AD3F7&text_color=ffffff"/>
-  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Pratham-U-dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6AD3F7&text_color=ffffff&langs_count=8"/>
-</p>
+
+## 📊 GitHub at a Glance
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Pratham-U-dev&theme=tokyonight&hide_border=true&background=0D1117&ring=6AD3F7&fire=6AD3F7&currStreakLabel=6AD3F7&sideLabels=6AD3F7&dates=ffffff&card_width=500" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Pratham-U-dev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=false&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=22D3EE&text_color=ffffff"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Pratham-U-dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=ffffff&langs_count=8"/>
 </p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Pratham-U-dev&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=6AD3F7&line=6AD3F7&point=ffffff" width="100%"/>
-</p>
-
-## 🐍 Contribution Snake
 
 <p align="center">
   <picture>
@@ -101,26 +79,8 @@ currently_exploring:
   </picture>
 </p>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-trophies.vercel.app/?username=Pratham-U-dev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
-</p>
-
----
-
-## 💡 What I'm Building
-
-> I believe in **owning projects end-to-end** — from architecture and backend to deployment and UX.
-> My sweet spot: combining **AI/ML with practical tooling** to automate things that slow people down.
-
-- 🔭 Building **AutoVue** — real-time vehicle health scoring with ML (LSTM, Random Forest, K-Means)
-- 🤖 Built **OCR + n8n pipelines** to extract structured data from unstructured exam PDFs
-- 🌐 Comfortable across **React, FastAPI, Node.js, cloud infra**
-- 🧩 Always prototyping — fast iteration is the goal
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+<div align="center">
+  <sub>Always prototyping. Fast iteration is the goal. Let's build something. ✨</sub>
+</div>

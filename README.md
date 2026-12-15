@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Pratham U — AI & ML Engineer focused on LLMs, RAG and AI Agents" width="100%"/>
+<img width="1200" height="320" alt="hero" src="https://github.com/user-attachments/assets/4560885c-bb59-4f11-b32c-bf2bc95378d9" />
 
 <br/>
 
